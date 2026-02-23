@@ -30,7 +30,8 @@ CUHKSZ-3D-2DFaces
 └─── score
 ```
 
-
+For facial attractiveness prediction, we recommond to use BFM-based methods like [**Deep3D**](https://github.com/sicxu/Deep3DFaceRecon_pytorch) for 3D facial reconstruction model, then you need to save lm3d68 and lm68 for the following analysis.
+Once you get these 2D and 3D landmarks, you can train your predition model using `3drafa_mebeauty.py` and `3drafa_scut.py`
 
 ## Citation
 
